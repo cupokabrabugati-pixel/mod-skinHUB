@@ -1,0 +1,2 @@
+# mod-skinHUB
+yes
